@@ -113,10 +113,7 @@
 
   <nav>
     <ul id="nav-menu">
-      <li data-section="about" class="active">About</li>
-      <!-- coming soon... <li data-section="merch">Merch</li> -->
-      <li data-section="games">Games</li>
-      <li data-section="contact">Contact</li>
+      <li data-section="backhome" class="active">Back Home</li>
     </ul>
   </nav>
 
@@ -229,7 +226,7 @@
     });*/
 
     // Games items click show game info alert
-    const gamesList = document.getElementById('games-list');
+    const gamesList = document.getElementById('backhome');
     gamesList.querySelectorAll('li').forEach(item => {
       item.addEventListener('click', () => {
         console.log("Going to https://www.pineapple-productions.net/" + item.getAttribute("link"));
